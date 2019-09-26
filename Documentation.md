@@ -37,7 +37,7 @@ Alignment
 * `center()`
 
 Hover text
-* 'hover(String text)`
+* `hover(String text)`
 
 ### Button
 Adds a button.  The `id` is used in the returned `Properties`.
@@ -47,10 +47,10 @@ Adds a button.  The `id` is used in the returned `Properties`.
 
 **Methods**
 
-* 'confirm(String message, String question)`
+* `confirm(String message, String question)`
 When the button is clicked a Yes/No box is shown for confirmation.  `question` is the title of the box, `message` is the text inside the box.
 
-* 'hover(String text)`
+* `hover(String text)`
 
 ### Entry
 Add a text input.  There are two methods available for this element, `id` is used in the returned `Properties`, `value` is optional pre-filled text, and `maxChars` limits the characters allowed.
@@ -60,14 +60,13 @@ Add a text input.  There are two methods available for this element, `id` is use
 
 **Methods**
 
-* `onEnter(String command)`
-When the Enter key is pressed whilst in the `entry` box, this is sent as if it was the id of a pressed button.  (See `com.wurmonline.server.questions.ItemCreationQuestion.class` for a usage example.)
+* `onEnter(String command)` - When the Enter key is pressed whilst in the `entry` box, this is sent as if it was the id of a pressed button.  (See `com.wurmonline.server.questions.ItemCreationQuestion.class` for a usage example.)
 
 Hover text
-* 'hover(String text)`
+* `hover(String text)`
 
 ### Checkbox
-Adds a toggleable checkbox.  `id` is used in the returned `Properties`, `label` is the label text, `checked` is optional and allows preselecting of the checkbox (default is false).
+Adds a toggle-able checkbox.  `id` is used in the returned `Properties`, `label` is the label text, `checked` is optional and allows preselecting of the checkbox (default is false).
 
     .checkbox("my-id", "Label text")
     .checkbox("my-id", "Label text", true)
@@ -93,7 +92,7 @@ Adds a dropdown selector box.  Several methods are available for creation.  `id`
     .dropdown("my-id", myList, myList.size() - 1) // Last option is preselected
 
 ### Table
-Adds a table of elements.  `columnTitles` is an array of `String`s defining the title for each column, `rowData` is a 'Collection<T>' whose contents will be passed to, `rowBuilder`, which a `BMLFor` (see below) that iterates through each item in `rowData` and creates a row of BML.
+Adds a table of elements.  `columnTitles` is an array of `String`s defining the title for each column, `rowData` is a `Collection<T>` whose contents will be passed to, `rowBuilder`, which a `BMLFor` (see below) that iterates through each item in `rowData` and creates a row of BML.
 
     .table(new String[] {"One", "Two", "Three"}, myData,
         (nextObject, b) -> 
