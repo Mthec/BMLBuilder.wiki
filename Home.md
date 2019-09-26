@@ -1,4 +1,6 @@
-BMLBuilder is a set of helper classes for constructing BML messages for Wurm Unlimited.  See [ago's wiki page](https://github.com/ago1024/WurmServerModLauncher/wiki/BML) for a more in-depth description of BML.
+BMLBuilder is a set of helper classes for constructing BML messages for Wurm Unlimited.  See [ago's wiki page](https://github.com/ago1024/WurmServerModLauncher/wiki/BML) for a more in-depth view of BML as a language.
+
+[List of elements and their usage](https://github.com/Mthec/BMLBuilder/wiki/Documentation)
 
 Quick start:
 
@@ -35,3 +37,7 @@ Quick start:
 
         // Send the BML
     getResponder().getCommunicator().sendBml(300, 400, false, true, bml, 200, 200, 200, title);
+
+For some more in depth example see my other projects:
+* [Crafter questions](https://github.com/Mthec/Crafter/tree/master/src/main/java/com/wurmonline/server/questions)
+* [AnimalContracts question](https://github.com/Mthec/AnimalContracts/blob/master/src/main/java/com/wurmonline/server/questions/AnimalContractManagementQuestion.java)
