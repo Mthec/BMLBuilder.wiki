@@ -1,4 +1,4 @@
-BMLBuilder is a set of helper classes for constructing BML messages for Wurm Unlimited.
+BMLBuilder is a set of helper classes for constructing BML messages for Wurm Unlimited.  See [ago's wiki page](https://github.com/ago1024/WurmServerModLauncher/wiki/BML) for a more in-depth description of BML.
 
 Quick start:
 
